@@ -1,0 +1,4 @@
+# Report patterns
+Compact: **Outcome** (status + result + decisive caveat), **Changes** (small table), **Verification & limits** (evidence-linked findings), **Next** (only meaningful remaining tasks), **Artifacts** (if relevant).
+Full: abstract; changes; experiments/evidence; risks/boundaries; directions/actions; optional artifacts. Use E/C/B/R/A IDs when relationships are complex.
+For mathematics, distinguish a lemma proved under named assumptions from numerical corroboration and open conjectures. For empirical research, record design, controls, sample size, units, uncertainty and alternative explanations; do not infer causation without an adequate design. For engineering, differentiate unit, integration, regression and production checks, and distinguish test execution from inspection. For multi-agent handoffs, include state, dependencies, exact entry points and reproduction commands, not hidden reasoning.
